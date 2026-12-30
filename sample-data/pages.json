@@ -1,0 +1,6 @@
+[{"cursor":2,"messages":[
+{"id":1,"data":{"orbistatsId":"DEMO-1","dataType":"Livescore","score":{"totalHomeScore":0,"totalAwayScore":0}}},
+{"id":2,"data":{"orbistatsId":"DEMO-1","dataType":"Livescore","score":{"totalHomeScore":1,"totalAwayScore":0}}}]},
+{"cursor":3,"messages":[
+{"id":2,"data":{"orbistatsId":"DEMO-1","dataType":"Livescore","score":{"totalHomeScore":1,"totalAwayScore":0}}},
+{"id":3,"data":{"orbistatsId":"DEMO-1","dataType":"Livescore","score":{"totalHomeScore":2,"totalAwayScore":0}}}]}]
